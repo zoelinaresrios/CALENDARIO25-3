@@ -1,0 +1,69 @@
+body {
+  font-family: 'Georgia', serif;
+  background-color: #fff0f5;
+  color: #5a3e57;
+  text-align: center;
+  margin: 0;
+  padding: 20px;
+}
+
+h1 {
+  font-family: 'Brush Script MT', cursive;
+  font-size: 3em;
+  color: #d36ba6;
+  margin-bottom: 10px;
+}
+
+button {
+  background-color: #f8d4e0;
+  border: none;
+  padding: 10px 15px;
+  margin: 5px;
+  font-size: 1em;
+  color: #5a3e57;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: background-color 0.3s;
+}
+
+button:hover {
+  background-color: #f0b7cd;
+}
+
+table {
+  border-collapse: collapse;
+  margin: 20px auto;
+  background-color: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+th, td {
+  border: 1px solid #e0cce1;
+  padding: 10px;
+  width: 40px;
+  height: 40px;
+  text-align: center;
+}
+
+th {
+  background-color: #f8d4e0;
+  color: #5a3e57;
+}
+
+.today {
+  background-color: #ffe0eb;
+  font-weight: bold;
+  color: #c33666;
+  border: 2px solid #c33666;
+  border-radius: 6px;
+}
+
+.patrio {
+  background-color: #e6f0fa;
+  font-weight: bold;
+  color: #336699;
+  border: 2px solid #336699;
+  border-radius: 6px;
+}
